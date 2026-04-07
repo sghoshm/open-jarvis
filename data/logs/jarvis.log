@@ -1,0 +1,461 @@
+2026-04-06 13:35:13 | INFO | TTS engine: pyttsx3
+2026-04-06 13:35:13 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 13:35:13 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 13:35:13 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 13:35:13 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 13:35:13 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 13:35:13 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 13:35:14 | INFO | TTS voice: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-GB_HAZEL_11.0
+2026-04-06 13:35:14 | INFO | pyttsx3 TTS initialized.
+2026-04-06 13:35:14 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 13:35:20 | DEBUG | pyttsx3 TTS: 'Boss, 2 plus 2 equals 4....'
+2026-04-06 13:35:20 | DEBUG | Generated ~6 tokens in 7.3s
+2026-04-06 13:35:20 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 13:44:30 | INFO | TTS engine: pyttsx3
+2026-04-06 13:44:30 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 13:44:30 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 13:44:30 | INFO | TTS voice: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-GB_HAZEL_11.0
+2026-04-06 13:44:30 | INFO | pyttsx3 TTS initialized.
+2026-04-06 13:44:30 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 13:44:33 | INFO | System tray icon initialized.
+2026-04-06 13:44:33 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 13:44:33 | INFO | Stop speaking: <alt>+x
+2026-04-06 13:44:33 | INFO | Global hotkey listener started.
+2026-04-06 13:44:33 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 13:44:33 | ERROR | Failed to load wake word model: [ONNXRuntimeError] : 3 : NO_SUCHFILE : Load model from C:\Users\sumon\AppData\Local\Programs\Python\Python312\Lib\site-packages\openwakeword\resources/models/hey_jarvis_v0.1.onnx failed:Load model C:\Users\sumon\AppData\Local\Programs\Python\Python312\Lib\site-packages\openwakeword\resources/models/hey_jarvis_v0.1.onnx failed. File doesn't exist
+2026-04-06 13:44:33 | INFO | To install models manually: python -c "import openwakeword; openwakeword.utils.download_models()"
+2026-04-06 13:44:34 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 13:49:02 | INFO | TTS engine: pyttsx3
+2026-04-06 13:49:02 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 13:49:02 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 13:49:03 | INFO | TTS voice: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-GB_HAZEL_11.0
+2026-04-06 13:49:03 | INFO | pyttsx3 TTS initialized.
+2026-04-06 13:49:03 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 13:49:04 | INFO | System tray icon initialized.
+2026-04-06 13:49:04 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 13:49:04 | INFO | Stop speaking: <alt>+x
+2026-04-06 13:49:04 | INFO | Global hotkey listener started.
+2026-04-06 13:49:04 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 13:49:04 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 13:49:04 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 13:49:04 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 13:52:12 | INFO | Wake word detector stopped.
+2026-04-06 13:52:12 | INFO | Hotkey listener stopped.
+2026-04-06 13:54:52 | INFO | TTS engine: pyttsx3
+2026-04-06 13:54:52 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 13:54:52 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 13:54:52 | INFO | TTS voice: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-GB_HAZEL_11.0
+2026-04-06 13:54:52 | INFO | pyttsx3 TTS initialized.
+2026-04-06 13:54:52 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 13:55:31 | INFO | TTS engine: pyttsx3
+2026-04-06 13:55:31 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 13:55:31 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 13:55:31 | INFO | TTS voice: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-GB_HAZEL_11.0
+2026-04-06 13:55:31 | INFO | pyttsx3 TTS initialized.
+2026-04-06 13:55:31 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 13:55:32 | INFO | System tray icon initialized.
+2026-04-06 13:55:32 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 13:55:32 | INFO | Stop speaking: <alt>+x
+2026-04-06 13:55:32 | INFO | Global hotkey listener started.
+2026-04-06 13:55:32 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 13:55:32 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 13:55:32 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 13:55:32 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 14:21:21 | INFO | TTS engine: pyttsx3
+2026-04-06 14:21:21 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 14:21:21 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 14:21:21 | INFO | TTS voice: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-GB_HAZEL_11.0
+2026-04-06 14:21:21 | INFO | pyttsx3 TTS initialized.
+2026-04-06 14:21:21 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 14:21:23 | INFO | System tray icon initialized.
+2026-04-06 14:21:23 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 14:21:23 | INFO | Stop speaking: <alt>+x
+2026-04-06 14:21:23 | INFO | Global hotkey listener started.
+2026-04-06 14:21:23 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 14:21:23 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 14:21:23 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 14:21:23 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 14:23:49 | INFO | TTS engine: pyttsx3
+2026-04-06 14:23:49 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 14:23:49 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 14:23:49 | INFO | TTS voice: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-GB_HAZEL_11.0
+2026-04-06 14:23:49 | INFO | pyttsx3 TTS initialized.
+2026-04-06 14:23:49 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 14:23:50 | INFO | System tray icon initialized.
+2026-04-06 14:23:50 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 14:23:50 | INFO | Stop speaking: <alt>+x
+2026-04-06 14:23:50 | INFO | Global hotkey listener started.
+2026-04-06 14:23:50 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 14:23:50 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 14:23:50 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 14:23:50 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 14:27:54 | INFO | Wake word detector stopped.
+2026-04-06 14:27:54 | INFO | Hotkey listener stopped.
+2026-04-06 14:28:22 | INFO | TTS engine: pyttsx3
+2026-04-06 14:28:22 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 14:28:22 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 14:28:22 | INFO | TTS voice: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-GB_HAZEL_11.0
+2026-04-06 14:28:22 | INFO | pyttsx3 TTS initialized.
+2026-04-06 14:28:22 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 14:28:23 | INFO | System tray icon initialized.
+2026-04-06 14:28:23 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 14:28:23 | INFO | Stop speaking: <alt>+x
+2026-04-06 14:28:23 | INFO | Global hotkey listener started.
+2026-04-06 14:28:23 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 14:28:23 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 14:28:23 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 14:28:23 | DEBUG | pyttsx3 TTS: 'JARVIS online. Ready when you are, Boss....'
+2026-04-06 14:28:49 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:28:49 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:28:49 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:28:49 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:29:16 | DEBUG | pyttsx3 TTS: 'Boss, everything's running smoothly....'
+2026-04-06 14:29:16 | DEBUG | pyttsx3 TTS: 'Any specific tasks or issues you need assistance with?...'
+2026-04-06 14:29:16 | DEBUG | Generated ~13 tokens in 27.0s
+2026-04-06 14:29:16 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:29:50 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:29:50 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:29:50 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:29:50 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:29:55 | DEBUG | pyttsx3 TTS: 'Boss, I see you're back....'
+2026-04-06 14:29:55 | DEBUG | pyttsx3 TTS: 'What can I assist you with today?...'
+2026-04-06 14:29:55 | DEBUG | Generated ~12 tokens in 4.7s
+2026-04-06 14:29:55 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:31:53 | INFO | Wake word detector stopped.
+2026-04-06 14:31:53 | INFO | Hotkey listener stopped.
+2026-04-06 14:32:27 | INFO | TTS engine: pyttsx3
+2026-04-06 14:32:27 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 14:32:27 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 14:32:27 | INFO | TTS voice: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Speech\Voices\Tokens\TTS_MS_EN-GB_HAZEL_11.0
+2026-04-06 14:32:27 | INFO | pyttsx3 TTS worker ready.
+2026-04-06 14:32:29 | INFO | System tray icon initialized.
+2026-04-06 14:32:29 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 14:32:29 | INFO | Stop speaking: <alt>+x
+2026-04-06 14:32:29 | INFO | Global hotkey listener started.
+2026-04-06 14:32:29 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 14:32:29 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 14:32:29 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 14:32:35 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:32:35 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:32:35 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:32:35 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:32:44 | DEBUG | Generated ~8 tokens in 8.9s
+2026-04-06 14:32:44 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:32:48 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:32:48 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:32:48 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:32:48 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:32:51 | DEBUG | Generated ~9 tokens in 3.8s
+2026-04-06 14:32:51 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:33:05 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:33:05 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:33:05 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:33:05 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:33:10 | DEBUG | Generated ~27 tokens in 5.6s
+2026-04-06 14:33:10 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:33:14 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:33:14 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:33:14 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:33:14 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:33:25 | DEBUG | Generated ~42 tokens in 11.5s
+2026-04-06 14:33:25 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:36:48 | INFO | Wake word detector stopped.
+2026-04-06 14:36:48 | INFO | Hotkey listener stopped.
+2026-04-06 14:37:31 | INFO | TTS engine: sapi
+2026-04-06 14:37:31 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 14:37:31 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 14:37:31 | INFO | Win32 SAPI TTS ready (rate=2, vol=100)
+2026-04-06 14:37:32 | INFO | System tray icon initialized.
+2026-04-06 14:37:32 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 14:37:32 | INFO | Stop speaking: <alt>+x
+2026-04-06 14:37:32 | INFO | Global hotkey listener started.
+2026-04-06 14:37:32 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 14:37:32 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 14:37:32 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 14:39:24 | INFO | TTS engine: sapi
+2026-04-06 14:39:24 | DEBUG | ContextManager: window=20 pairs, system prompt (354 chars)
+2026-04-06 14:39:24 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 14:39:24 | INFO | Win32 SAPI TTS ready (rate=2, vol=100)
+2026-04-06 14:39:25 | INFO | System tray icon initialized.
+2026-04-06 14:39:25 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 14:39:25 | INFO | Stop speaking: <alt>+x
+2026-04-06 14:39:25 | INFO | Global hotkey listener started.
+2026-04-06 14:39:25 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 14:39:25 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 14:39:25 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 14:39:30 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:39:30 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:39:30 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:39:30 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:39:34 | DEBUG | Generated ~8 tokens in 4.6s
+2026-04-06 14:39:34 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:39:44 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:39:44 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:39:44 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:39:44 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:39:48 | DEBUG | Generated ~9 tokens in 4.0s
+2026-04-06 14:39:48 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:39:55 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:39:55 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:39:55 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:39:55 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:39:58 | DEBUG | Generated ~8 tokens in 3.6s
+2026-04-06 14:39:58 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:40:21 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:40:21 | DEBUG | Router: fast task → qwen3:8b
+2026-04-06 14:40:21 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:40:21 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:40:26 | DEBUG | Generated ~21 tokens in 4.7s
+2026-04-06 14:40:26 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:41:08 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:41:08 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:41:08 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:41:08 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:41:16 | DEBUG | Generated ~37 tokens in 7.3s
+2026-04-06 14:41:16 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:45:18 | INFO | Wake word detector stopped.
+2026-04-06 14:45:18 | INFO | Hotkey listener stopped.
+2026-04-06 14:46:47 | INFO | TTS engine: sapi
+2026-04-06 14:46:47 | DEBUG | ContextManager: window=20 pairs, system prompt (1060 chars)
+2026-04-06 14:46:47 | DEBUG | ModelRouter: default=qwen3:8b, models={'general': 'qwen3:8b', 'code': 'qwen3:8b', 'fast': 'qwen3:8b', 'vision': 'llava'}
+2026-04-06 14:46:47 | INFO | Win32 SAPI TTS ready (rate=2, vol=100)
+2026-04-06 14:46:48 | INFO | System tray icon initialized.
+2026-04-06 14:46:48 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 14:46:48 | INFO | Stop speaking: <alt>+x
+2026-04-06 14:46:48 | INFO | Global hotkey listener started.
+2026-04-06 14:46:48 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 14:46:49 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 14:46:49 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 14:47:15 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:47:15 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:47:15 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:47:15 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:47:23 | DEBUG | Generated ~36 tokens in 8.7s
+2026-04-06 14:47:23 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:47:26 | INFO | Wake word detector stopped.
+2026-04-06 14:47:26 | INFO | Hotkey listener stopped.
+2026-04-06 14:47:36 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 14:47:36 | DEBUG | Router: general task → qwen3:8b
+2026-04-06 14:47:36 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 14:47:36 | DEBUG | Streaming from model 'qwen3:8b'...
+2026-04-06 14:47:38 | DEBUG | Generated ~7 tokens in 2.5s
+2026-04-06 14:47:38 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 14:55:22 | INFO | Wake word detector stopped.
+2026-04-06 14:55:22 | INFO | Hotkey listener stopped.
+2026-04-06 15:02:08 | INFO | EdgeTTS voice: en-GB-RyanNeural
+2026-04-06 15:02:08 | INFO | TTS engine: edge
+2026-04-06 15:02:08 | DEBUG | ContextManager: window=20 pairs, system prompt (1060 chars)
+2026-04-06 15:02:08 | DEBUG | ModelRouter: default=llama3.1:8b, models={'general': 'llama3.1:8b', 'code': 'qwen3:8b', 'fast': 'llama3.1:8b', 'vision': 'llava'}
+2026-04-06 15:02:12 | INFO | System tray icon initialized.
+2026-04-06 15:02:12 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 15:02:12 | INFO | Stop speaking: <alt>+x
+2026-04-06 15:02:12 | INFO | Global hotkey listener started.
+2026-04-06 15:02:12 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 15:02:12 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 15:02:12 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 15:02:28 | DEBUG | State: IDLE → SPEAKING
+2026-04-06 15:02:28 | DEBUG | Generating JARVIS theme (first time)...
+2026-04-06 15:02:28 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:02:36 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:02:36 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:02:36 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:02:36 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:02:36 | ERROR | Ollama streaming error: 404 Client Error: Not Found for url: http://localhost:11434/api/chat
+2026-04-06 15:02:36 | DEBUG | Generated ~0 tokens in 0.0s
+2026-04-06 15:02:36 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:02:48 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:02:48 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:02:48 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:02:48 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:02:50 | ERROR | Ollama streaming error: 404 Client Error: Not Found for url: http://localhost:11434/api/chat
+2026-04-06 15:02:50 | DEBUG | Generated ~0 tokens in 2.0s
+2026-04-06 15:02:50 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:02:56 | DEBUG | State: IDLE → SPEAKING
+2026-04-06 15:02:56 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:03:09 | INFO | Wake word detector stopped.
+2026-04-06 15:03:09 | INFO | Hotkey listener stopped.
+2026-04-06 15:10:13 | INFO | EdgeTTS voice: en-GB-RyanNeural
+2026-04-06 15:10:13 | INFO | TTS engine: edge
+2026-04-06 15:10:13 | DEBUG | ContextManager: window=20 pairs, system prompt (1060 chars)
+2026-04-06 15:10:13 | DEBUG | ModelRouter: default=llama3.1:8b, models={'general': 'llama3.1:8b', 'code': 'qwen3:8b', 'fast': 'llama3.1:8b', 'vision': 'llava'}
+2026-04-06 15:10:15 | INFO | System tray icon initialized.
+2026-04-06 15:10:15 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 15:10:15 | INFO | Stop speaking: <alt>+x
+2026-04-06 15:10:15 | INFO | Global hotkey listener started.
+2026-04-06 15:10:15 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 15:10:15 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 15:10:15 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 15:14:24 | DEBUG | State: IDLE → SPEAKING
+2026-04-06 15:14:24 | DEBUG | Generating JARVIS theme (first time)...
+2026-04-06 15:14:24 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:14:34 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:14:34 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:14:34 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:14:34 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:14:36 | DEBUG | Generated ~2 tokens in 2.6s
+2026-04-06 15:14:36 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:14:46 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:14:46 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:14:46 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:14:46 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:14:49 | DEBUG | Generated ~5 tokens in 2.6s
+2026-04-06 15:14:49 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:15:11 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:15:11 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:15:11 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:15:11 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:15:14 | DEBUG | Generated ~10 tokens in 2.7s
+2026-04-06 15:15:14 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:15:48 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:15:48 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:15:48 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:15:48 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:15:51 | DEBUG | Generated ~29 tokens in 3.0s
+2026-04-06 15:15:51 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:16:16 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:16:16 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:16:16 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:16:16 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:16:19 | DEBUG | Generated ~25 tokens in 2.8s
+2026-04-06 15:16:19 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:16:53 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:16:53 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:16:53 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:16:53 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:16:56 | DEBUG | Generated ~18 tokens in 2.8s
+2026-04-06 15:16:56 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:17:30 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:17:30 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:17:30 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:17:30 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:17:32 | DEBUG | Generated ~11 tokens in 2.7s
+2026-04-06 15:17:32 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:17:46 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:17:46 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 15:17:46 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:17:46 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:17:49 | DEBUG | Generated ~9 tokens in 2.7s
+2026-04-06 15:17:49 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:18:18 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:18:18 | DEBUG | Router: fast task → llama3.1:8b
+2026-04-06 15:18:18 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:18:18 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:18:21 | DEBUG | Generated ~7 tokens in 2.5s
+2026-04-06 15:18:21 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:18:40 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 15:18:40 | DEBUG | Router: fast task → llama3.1:8b
+2026-04-06 15:18:40 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 15:18:40 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 15:18:42 | DEBUG | Generated ~9 tokens in 2.7s
+2026-04-06 15:18:42 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 15:26:01 | INFO | EdgeTTS voice: en-GB-RyanNeural
+2026-04-06 15:26:01 | INFO | TTS engine: edge
+2026-04-06 15:26:01 | DEBUG | ContextManager: window=20 pairs, system prompt (1060 chars)
+2026-04-06 15:26:01 | DEBUG | ModelRouter: default=llama3.1:8b, models={'general': 'llama3.1:8b', 'code': 'qwen3:8b', 'fast': 'llama3.1:8b', 'vision': 'llava'}
+2026-04-06 15:26:03 | INFO | System tray icon initialized.
+2026-04-06 15:26:03 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 15:26:03 | INFO | Stop speaking: <alt>+x
+2026-04-06 15:26:03 | INFO | Global hotkey listener started.
+2026-04-06 15:26:03 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 15:26:03 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 15:26:03 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 15:30:36 | INFO | Wake word detector stopped.
+2026-04-06 15:30:36 | INFO | Hotkey listener stopped.
+2026-04-06 22:19:13 | INFO | EdgeTTS voice: en-GB-RyanNeural
+2026-04-06 22:19:13 | INFO | TTS engine: edge
+2026-04-06 22:19:13 | DEBUG | ContextManager: window=20 pairs, system prompt (1060 chars)
+2026-04-06 22:19:13 | DEBUG | ModelRouter: default=llama3.1:8b, models={'general': 'llama3.1:8b', 'code': 'qwen3:8b', 'fast': 'llama3.1:8b', 'vision': 'llava'}
+2026-04-06 22:19:14 | INFO | System tray icon initialized.
+2026-04-06 22:19:14 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 22:19:14 | INFO | Stop speaking: <alt>+x
+2026-04-06 22:19:14 | INFO | Global hotkey listener started.
+2026-04-06 22:19:14 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 22:19:14 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 22:19:14 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 22:20:18 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 22:20:18 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 22:20:18 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 22:20:21 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 22:20:21 | DEBUG | Generated ~4 tokens in 2.7s
+2026-04-06 22:20:21 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 22:21:44 | DEBUG | State: IDLE → SPEAKING
+2026-04-06 22:21:44 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 22:21:44 | ERROR | ffmpeg not found — cannot convert audio to MP3. Install with: winget install Gyan.FFmpeg
+2026-04-06 22:21:44 | WARNING | Song download failed — falling back to JARVIS theme.
+2026-04-06 22:21:44 | DEBUG | Generating JARVIS theme (first time)...
+2026-04-06 22:21:58 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 22:21:58 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 22:21:58 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 22:22:01 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 22:22:01 | DEBUG | Generated ~9 tokens in 2.6s
+2026-04-06 22:22:01 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 22:28:10 | INFO | Wake word detector stopped.
+2026-04-06 22:28:10 | INFO | Hotkey listener stopped.
+2026-04-06 22:32:23 | INFO | EdgeTTS voice: en-GB-RyanNeural
+2026-04-06 22:32:23 | INFO | TTS engine: edge
+2026-04-06 22:32:23 | DEBUG | ContextManager: window=20 pairs, system prompt (1060 chars)
+2026-04-06 22:32:23 | DEBUG | ModelRouter: default=llama3.1:8b, models={'general': 'llama3.1:8b', 'code': 'qwen3:8b', 'fast': 'llama3.1:8b', 'vision': 'llava'}
+2026-04-06 22:32:32 | INFO | System tray icon initialized.
+2026-04-06 22:32:32 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 22:32:32 | INFO | Stop speaking: <alt>+x
+2026-04-06 22:32:32 | INFO | Global hotkey listener started.
+2026-04-06 22:32:32 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 22:32:32 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 22:32:32 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 22:32:47 | DEBUG | State: IDLE → SPEAKING
+2026-04-06 22:32:47 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 22:32:47 | INFO | Playing: lets_cook.mp3
+2026-04-06 22:35:20 | INFO | EdgeTTS voice: en-GB-RyanNeural
+2026-04-06 22:35:20 | INFO | TTS engine: edge
+2026-04-06 22:35:20 | DEBUG | ContextManager: window=20 pairs, system prompt (1060 chars)
+2026-04-06 22:35:20 | DEBUG | ModelRouter: default=llama3.1:8b, models={'general': 'llama3.1:8b', 'code': 'qwen3:8b', 'fast': 'llama3.1:8b', 'vision': 'llava'}
+2026-04-06 22:35:22 | INFO | System tray icon initialized.
+2026-04-06 22:35:22 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 22:35:22 | INFO | Stop speaking: <alt>+x
+2026-04-06 22:35:22 | INFO | Global hotkey listener started.
+2026-04-06 22:35:22 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 22:35:22 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 22:35:23 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 22:35:41 | DEBUG | State: IDLE → SPEAKING
+2026-04-06 22:35:41 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 22:35:41 | INFO | Playing: lets_cook.mp3
+2026-04-06 22:35:55 | DEBUG | State: IDLE → SPEAKING
+2026-04-06 22:35:55 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 22:35:55 | INFO | Playing: lets_cook.mp3
+2026-04-06 22:36:20 | INFO | Wake word detector stopped.
+2026-04-06 22:36:20 | INFO | Hotkey listener stopped.
+2026-04-06 22:38:59 | INFO | Wake word detector stopped.
+2026-04-06 22:38:59 | INFO | Hotkey listener stopped.
+2026-04-06 22:40:20 | INFO | EdgeTTS voice: en-GB-RyanNeural
+2026-04-06 22:40:20 | INFO | TTS engine: edge
+2026-04-06 22:40:20 | DEBUG | ContextManager: window=20 pairs, system prompt (1060 chars)
+2026-04-06 22:40:20 | DEBUG | ModelRouter: default=llama3.1:8b, models={'general': 'llama3.1:8b', 'code': 'qwen3:8b', 'fast': 'llama3.1:8b', 'vision': 'llava'}
+2026-04-06 22:40:22 | INFO | System tray icon initialized.
+2026-04-06 22:40:22 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 22:40:22 | INFO | Stop speaking: <alt>+x
+2026-04-06 22:40:22 | INFO | Global hotkey listener started.
+2026-04-06 22:40:22 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 22:40:22 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 22:40:22 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 22:43:54 | INFO | Wake word detector stopped.
+2026-04-06 22:43:54 | INFO | Hotkey listener stopped.
+2026-04-06 22:49:33 | INFO | EdgeTTS voice: en-GB-RyanNeural
+2026-04-06 22:49:33 | INFO | TTS engine: edge
+2026-04-06 22:49:33 | DEBUG | ContextManager: window=20 pairs, system prompt (1060 chars)
+2026-04-06 22:49:33 | DEBUG | ModelRouter: default=llama3.1:8b, models={'general': 'llama3.1:8b', 'code': 'qwen3:8b', 'fast': 'llama3.1:8b', 'vision': 'llava'}
+2026-04-06 22:49:34 | INFO | System tray icon initialized.
+2026-04-06 22:49:34 | INFO | Alt+Z overlay: <alt>+z
+2026-04-06 22:49:34 | INFO | Stop speaking: <alt>+x
+2026-04-06 22:49:34 | INFO | Global hotkey listener started.
+2026-04-06 22:49:34 | INFO | Loading OpenWakeWord model: hey_jarvis
+2026-04-06 22:49:34 | INFO | Wake word model loaded: 'hey_jarvis'
+2026-04-06 22:49:34 | INFO | Wake word detector running — say 'hey jarvis'
+2026-04-06 22:49:52 | DEBUG | State: IDLE → SPEAKING
+2026-04-06 22:49:52 | DEBUG | State: SPEAKING → IDLE
+2026-04-06 22:49:52 | INFO | Playing via ffplay: lets_cook.mp3 [30s]
+2026-04-06 22:50:30 | DEBUG | State: IDLE → PROCESSING
+2026-04-06 22:50:30 | DEBUG | Router: general task → llama3.1:8b
+2026-04-06 22:50:30 | DEBUG | Streaming from model 'llama3.1:8b'...
+2026-04-06 22:50:44 | DEBUG | State: PROCESSING → SPEAKING
+2026-04-06 22:50:44 | DEBUG | Generated ~7 tokens in 13.4s
+2026-04-06 22:50:44 | DEBUG | State: SPEAKING → IDLE

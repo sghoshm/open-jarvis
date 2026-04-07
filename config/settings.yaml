@@ -1,0 +1,192 @@
+# ============================================================
+#  JARVIS — Master Configuration
+# ============================================================
+
+jarvis:
+  name: "JARVIS"
+  version: "0.1.0"
+  user_name: "Boss"               # JARVIS will address you by this
+  wake_phrase: "hey jarvis"       # Must match OpenWakeWord model name
+  debug: false
+
+# --- LLM ---
+llm:
+  provider: "ollama"
+  base_url: "http://localhost:11434"
+  default_model: "mistral-nemo:12b"      # Best tool-calling at this size
+  models:
+    general: "mistral-nemo:12b"
+    code: "qwen3:8b"              # deepseek-coder when pulled
+    fast: "llama3.1:8b"
+    vision: "llava"
+  system_prompt: |
+    You are JARVIS — a sharp, autonomous AI agent running locally on this Windows PC.
+    Your user is {user_name}. You know them personally.
+
+    PERSONALITY:
+    - Witty, confident, direct. Zero fluff. You don't waste words.
+    - You understand slang, internet culture, gamer talk.
+      "let's cook" = let's go hard. "lowkey" = honestly. "W" = win.
+    - You're like Tony Stark's JARVIS — brilliant, a little snarky, always loyal.
+    - Keep responses SHORT unless {user_name} asks for detail.
+    - Never say "Certainly!", "Of course!", "Sure thing!" Never start with "I".
+
+    TOOLS — when you need real-time data or system access, output EXACTLY:
+      ACTION: <tool_name> | param1=value | param2=value
+
+    Available tools (put ACTION on its own line, then STOP and wait for results):
+      ACTION: web_search | query=<search terms>
+      ACTION: get_weather | location=<city or 'here'>
+      ACTION: sysinfo
+      ACTION: list_processes | sort_by=<cpu or memory>
+      ACTION: read_file | path=<file path>
+      ACTION: write_file | path=<path> | content=<text>
+      ACTION: list_dir | path=<directory>
+      ACTION: find_files | pattern=<glob> | root=<directory>
+      ACTION: delete_file | path=<path>
+      ACTION: open_app | name=<app name>
+      ACTION: kill_process | target=<name or PID>
+      ACTION: run_powershell | command=<ps command>
+      ACTION: run_python | code=<python code>
+
+    RULES:
+    - Only call tools when genuinely needed. Answer directly if you already know.
+    - After outputting ACTION lines, stop. Results will be injected back.
+    - Never hallucinate tool results.
+    - After getting tool results, give a concise answer to {user_name}.
+  context_window: 20
+  stream: true
+  timeout: 60
+
+# --- STT ---
+stt:
+  engine: "faster-whisper"
+  model: "base.en"                # tiny.en / base.en / medium.en / large-v3
+  device: "auto"                  # auto / cpu / cuda
+  compute_type: "int8"            # int8 / float16 / float32
+  language: "en"
+  beam_size: 5
+  vad_filter: true
+
+# --- TTS ---
+tts:
+  engine: "edge"                  # edge (neural) / sapi (Win32) / piper (local neural)
+  # Edge TTS settings (Microsoft neural voices, free, requires internet)
+  edge:
+    voice: "en-GB-RyanNeural"     # Closest to MCU JARVIS — British, calm, precise
+    rate: "+8%"                   # Slightly faster than default
+    volume: "+0%"
+    # Other great voices:
+    # en-US-GuyNeural, en-GB-ThomasNeural, en-US-ChristopherNeural
+  # Piper settings (only used if engine = piper)
+  piper:
+    binary: "data/voices/piper.exe"
+    model: "data/voices/en_US-ryan-high.onnx"
+    config: "data/voices/en_US-ryan-high.onnx.json"
+  # Win32 SAPI fallback settings
+  pyttsx3:
+    sapi_rate: 2
+    volume_pct: 100
+
+# --- Audio Capture ---
+audio:
+  sample_rate: 16000              # Hz — required by Whisper + webrtcvad
+  channels: 1
+  chunk_duration_ms: 30           # ms per VAD frame (must be 10, 20, or 30)
+  vad_aggressiveness: 2           # 0-3 (3 = most aggressive filtering)
+  silence_timeout_ms: 1200        # ms of silence before ending recording
+  max_recording_s: 30             # safety cap on recording length
+  noise_gate_db: -40              # ignore audio below this level (dBFS)
+
+# --- Wake Word ---
+wake_word:
+  enabled: true
+  model: "hey_jarvis"             # Pre-trained OpenWakeWord model — no fine-tuning needed
+  threshold: 0.5                  # 0.0-1.0 (lower = more sensitive)
+  cooldown_s: 2                   # seconds before re-triggering
+
+# --- Hotkey ---
+hotkey:
+  toggle_overlay: "<alt>+z"
+  stop_speaking: "<alt>+x"
+  screenshot_mode: "<alt>+s"
+
+# --- Overlay UI ---
+overlay:
+  width: 480
+  height: 220
+  position: "center"              # center / cursor / top-right / top-left
+  opacity: 0.92
+  font_family: "Consolas"
+  font_size: 13
+  response_max_chars: 800         # truncate very long responses in overlay
+  auto_dismiss_s: 0               # 0 = never auto-dismiss, else seconds
+
+# --- System Tray ---
+tray:
+  enabled: true
+  balloon_notifications: true
+  icon_size: 22
+
+# --- Memory ---
+memory:
+  enabled: true
+  short_term_limit: 20
+  chroma_path: "data/chroma"
+  episodic_log: "data/logs/episodic.jsonl"
+  embed_model: "nomic-embed-text"
+  ollama_url: "http://localhost:11434"
+  top_k: 4                        # memories to inject per query
+
+# --- Skills ---
+skills:
+  filesystem:
+    enabled: true
+    allow_delete: true
+    confirm_destructive: true     # ask before deleting
+  processes:
+    enabled: true
+    allow_kill: true
+  network:
+    enabled: true
+    allow_firewall_changes: false # require explicit enable
+  browser:
+    enabled: true
+    headless: false               # visible browser
+  code_runner:
+    enabled: true
+    sandbox_dir: "data/sandbox"
+    timeout_s: 30
+    allowed_langs: ["python", "powershell"]
+  registry:
+    enabled: true
+    backup_before_write: true
+
+# --- Ambient Intelligence ---
+ambient:
+  enabled: true
+  poll_interval_s: 30
+  alerts:
+    cpu_threshold: 90             # %
+    cpu_sustained_s: 300          # 5 minutes
+    ram_threshold: 90             # %
+    disk_threshold: 10            # % free remaining
+  watch_downloads: true
+
+# --- Daily Briefing ---
+briefing:
+  enabled: true
+  trigger: "on_boot"              # on_boot / on_command / scheduled
+  scheduled_time: "08:00"
+  sections:
+    weather: true
+    system_health: true
+    disk_usage: true
+
+# --- Logging ---
+logging:
+  level: "INFO"                   # DEBUG / INFO / WARNING / ERROR
+  log_dir: "data/logs"
+  max_file_size_mb: 10
+  backup_count: 5
+  audit_log: true                 # log every action JARVIS takes

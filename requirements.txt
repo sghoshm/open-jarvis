@@ -1,0 +1,65 @@
+# ============================================================
+#  JARVIS — Python Dependencies
+# ============================================================
+
+# --- Audio & STT ---
+pyaudio==0.2.14
+webrtcvad==2.0.10
+faster-whisper==1.0.3
+sounddevice==0.4.6
+numpy==1.26.4
+scipy==1.13.0
+
+# --- TTS ---
+pyttsx3==2.90
+
+# --- Wake Word ---
+openwakeword==0.6.0
+
+# --- LLM / Ollama ---
+requests==2.32.3
+httpx==0.27.0
+sseclient-py==1.8.0
+
+# --- UI (Overlay + Tray) ---
+PyQt6==6.7.0
+
+# --- Global Hotkey ---
+pynput==1.7.7
+
+# --- System Access ---
+psutil==5.9.8
+pywin32==306
+WMI==1.5.1
+
+# --- Audio Control ---
+pycaw==20231005
+comtypes==1.4.4
+
+# --- Screen & OCR ---
+mss==9.0.1
+pytesseract==0.3.10
+Pillow==10.3.0
+pyautogui==0.9.54
+
+# --- Memory / Vector DB ---
+chromadb==0.5.5
+
+# --- Browser Agent ---
+playwright==1.44.0
+
+# --- File Parsing ---
+pypdf==4.2.0
+python-docx==1.1.2
+openpyxl==3.1.4
+
+# --- Config & Logging ---
+pyyaml==6.0.1
+loguru==0.7.2
+rich==13.7.1
+
+# --- Utilities ---
+schedule==1.2.2
+watchdog==4.0.0
+python-dateutil==2.9.0
+colorama==0.4.6
